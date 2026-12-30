@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India EMI Calculator – Home, Car, Personal &amp; Education Loan EMI in ₹ | RupeePlan</title>
+<meta name="description" content="Free India EMI calculator in ₹ for home, car, personal and education loans. Instant monthly EMI, total interest, amortization schedule and prepayment savings with Indian lakh/crore formatting.">
+<meta name="keywords" content="india emi calculator, home loan emi calculator, car loan emi, personal loan emi, education loan emi, emi calculator in rupees, loan amortization india">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://india-emi-calculator.pages.dev/">
+<meta name="theme-color" content="#001428">
+<meta property="og:type" content="website">
+<meta property="og:title" content="India EMI Calculator – Home, Car, Personal &amp; Education Loan EMI in ₹">
+<meta property="og:description" content="Calculate monthly EMI, total interest and amortization for Indian loans instantly. Free, no sign-up.">
+<meta property="og:url" content="https://india-emi-calculator.pages.dev/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23001428'/%3E%3Ctext x='50' y='68' font-size='52' text-anchor='middle' fill='%23fff' font-family='Arial' font-weight='bold'%3E%E2%82%B9%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Text:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"India EMI Calculator","url":"https://india-emi-calculator.pages.dev/","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"},"description":"Free EMI calculator for home, car, personal and education loans in India with amortization schedule and prepayment simulator."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between flat rate and reducing balance EMI?","acceptedAnswer":{"@type":"Answer","text":"With reducing balance, interest is charged only on the outstanding principal, so interest falls every month. Flat rate charges interest on the original amount for the full tenure and usually costs much more. Most Indian banks use reducing balance."}},{"@type":"Question","name":"Does prepaying a home loan reduce EMI or tenure?","acceptedAnswer":{"@type":"Answer","text":"You can usually choose. Reducing tenure while keeping the EMI unchanged saves the most interest. Floating-rate home loans for individuals generally have no prepayment penalty in India; confirm your lender terms."}},{"@type":"Question","name":"How much EMI can I afford on my salary in India?","acceptedAnswer":{"@type":"Answer","text":"Banks commonly assess FOIR, keeping total EMIs around 40 to 50 percent of net monthly income. Keeping EMIs below 40 percent leaves room for savings and emergencies."}},{"@type":"Question","name":"Are there tax benefits on loan EMIs in India?","acceptedAnswer":{"@type":"Answer","text":"Home loan principal may qualify under Section 80C and interest under Section 24(b) under the old tax regime, subject to limits. Education loan interest may qualify under Section 80E. Tax rules change; consult a tax advisor."}}]}</script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="/" aria-label="RupeePlan home"><span class="logo">₹</span> RupeePlan</a><nav aria-label="Primary"><a href="#calculator">Calculator</a><a href="#schedule">Amortization</a><a href="#prepayment">Prepayment</a><a href="#formula">Formula</a><a href="#faqs">FAQs</a></nav><a class="btn small" href="#schedule">View Schedule</a></header>
+<main>
+<section class="hero">
+<p class="eyebrow">Free • No sign-up • Instant results</p>
+<h1>India EMI Calculator</h1>
+<p class="lead">Calculate your monthly EMI in ₹ for home, car, personal and education loans — with total interest, a full amortization schedule and prepayment savings, formatted the Indian way (lakh &amp; crore).</p>
+<div class="badges"><span>✓ Reducing-balance formula</span><span>✓ Indian number formatting</span><span>✓ Amortization schedule</span><span>✓ Prepayment simulator</span></div>
+</section>
+<!-- Adsterra leaderboard slot 728x90 (320x50 mobile): paste ad code here. Rules: labeled, reserved height, never covers content or buttons, no popups/popunders. -->
+<aside class="ad ad-leaderboard" aria-label="Advertisement"><span>Advertisement</span><small>728 × 90</small></aside>
+<section id="calculator" class="calc card" aria-labelledby="calc-h">
+<h2 id="calc-h" class="sr">Loan EMI Calculator</h2>
+<div class="tabs" role="tablist" aria-label="Loan type">
+<button class="tab active" data-preset="home" role="tab" aria-selected="true">🏠 Home Loan</button>
+<button class="tab" data-preset="car" role="tab" aria-selected="false">🚗 Car Loan</button>
+<button class="tab" data-preset="personal" role="tab" aria-selected="false">👤 Personal Loan</button>
+<button class="tab" data-preset="education" role="tab" aria-selected="false">🎓 Education Loan</button>
+</div>
+<div class="grid">
+<form id="emi-form" autocomplete="off">
+<div class="field"><label for="amount">Loan Amount (₹) <span id="amount-words" class="hint"></span></label><input id="amount" type="number" min="10000" max="50000000" step="1000" value="5000000" inputmode="numeric"><input id="amount-range" type="range" min="10000" max="20000000" step="10000" value="5000000" aria-label="Loan amount slider"></div>
+<div class="field"><label for="rate">Annual Interest Rate (%)</label><input id="rate" type="number" min="0" max="24" step="0.05" value="8.5" inputmode="decimal"><input id="rate-range" type="range" min="5" max="24" step="0.05" value="8.5" aria-label="Interest rate slider"></div>
+<div class="field"><label for="tenure">Loan Tenure <span class="unit-toggle"><button type="button" id="unit-years" class="unit active">Years</button><button type="button" id="unit-months" class="unit">Months</button></span></label><input id="tenure" type="number" min="1" max="30" step="1" value="20" inputmode="numeric"><input id="tenure-range" type="range" min="1" max="30" step="1" value="20" aria-label="Tenure slider"></div>
+<div class="two">
+<div class="field"><label for="down">Down Payment (₹, optional)</label><input id="down" type="number" min="0" step="1000" value="0" inputmode="numeric"></div>
+<div class="field"><label for="fee">Processing Fee (%, optional)</label><input id="fee" type="number" min="0" max="5" step="0.05" value="0.5" inputmode="decimal"></div>
+</div>
+<button type="button" id="reset" class="btn ghost">↺ Reset</button>
+</form>
+<div class="results" aria-live="polite">
+<p class="r-label">Monthly EMI</p><p class="emi" id="emi">₹43,391</p><p class="hint" id="payoff"></p>
+<div class="donut-wrap"><svg id="donut" viewBox="0 0 120 120" role="img" aria-label="Principal versus interest chart"><circle cx="60" cy="60" r="48" class="donut-bg"/><circle cx="60" cy="60" r="48" id="donut-interest" class="donut-interest"/><circle cx="60" cy="60" r="48" id="donut-principal" class="donut-principal"/></svg><ul class="legend"><li><i class="dot principal"></i>Principal <b id="principal">–</b></li><li><i class="dot interest"></i>Total Interest <b id="interest">–</b></li></ul></div>
+<dl class="stats"><div><dt>Total Payable</dt><dd id="total">–</dd></div><div><dt>Processing Fee</dt><dd id="fee-amount">–</dd></div><div><dt>Loan Principal</dt><dd id="principal2">–</dd></div><div><dt>Tenure</dt><dd id="tenure-out">–</dd></div></dl>
+</div>
+</div>
+</section>
+<!-- Adsterra rectangle slot 300x250: paste ad code here. Keep clear spacing from calculator controls. -->
+<aside class="ad ad-rectangle" aria-label="Advertisement"><span>Advertisement</span><small>300 × 250</small></aside>
+<section id="prepayment" class="card">
+<h2>Prepayment Impact Simulator</h2>
+<p>See how one extra payment every year can cut your interest and close the loan sooner (keeping EMI unchanged).</p>
+<div class="field inline"><label for="prepay">Annual Prepayment (₹)</label><input id="prepay" type="number" min="0" step="5000" value="100000" inputmode="numeric"></div>
+<div class="stats three"><div><span>Interest Saved</span><b id="prepay-saved">–</b></div><div><span>Tenure Reduced</span><b id="prepay-tenure">–</b></div><div><span>New Payoff</span><b id="prepay-payoff">–</b></div></div>
+</section>
+<section id="schedule" class="card">
+<div class="section-head"><h2>Loan Amortization Schedule</h2><div class="unit-toggle"><button type="button" id="view-yearly" class="unit active">Yearly Summary</button><button type="button" id="view-monthly" class="unit">Monthly</button></div></div>
+<div class="table-wrap"><table><thead><tr><th>Period</th><th>EMI (₹)</th><th>Principal (₹)</th><th>Interest (₹)</th><th>Balance (₹)</th></tr></thead><tbody id="schedule-body"></tbody></table></div>
+</section>
+<!-- Adsterra in-content responsive slot: paste ad code here. No sticky ads over controls, no deceptive buttons. -->
+<aside class="ad ad-incontent" aria-label="Advertisement"><span>Advertisement</span><small>Responsive in-content</small></aside>
+<section id="formula" class="grid two-col">
+<article class="card"><h2>How EMI Is Calculated</h2><p>Indian banks use the reducing-balance formula:</p><p class="formula">EMI = P × r × (1 + r)<sup>n</sup> ÷ ((1 + r)<sup>n</sup> − 1)</p><ul><li><b>P</b> = loan principal (amount − down payment)</li><li><b>r</b> = monthly rate = annual rate ÷ 12 ÷ 100</li><li><b>n</b> = tenure in months</li></ul><p><b>Example:</b> ₹10,00,000 at 8.5% for 10 years → EMI of <b>₹12,399/month</b>, total interest about ₹4,87,858.</p></article>
+<article class="card"><h2>Smart Loan Comparison Tips</h2><h3>Repo-linked vs fixed rates</h3><p>Most floating home loans in India are linked to the RBI repo rate (EBLR), so EMIs or tenure change when the repo rate moves. Fixed rates cost more upfront but never change.</p><h3>Watch total interest, not just EMI</h3><p>A longer tenure lowers the EMI but can add lakhs in interest. Compare total payable across tenures before deciding.</p><h3>Factor in fees &amp; charges</h3><p>Processing fee (plus 18% GST), stamp duty, registration and insurance affect the true cost. Compare APR, not only the headline rate.</p></article>
+</section>
+<section id="faqs" class="card"><h2>Frequently Asked Questions</h2>
+<details open><summary>What is the difference between flat rate and reducing balance EMI?</summary><p>With reducing balance, interest is charged only on the outstanding principal, so interest falls every month. Flat rate charges interest on the original amount for the full tenure and usually costs much more. Most Indian banks use reducing balance.</p></details>
+<details><summary>Does prepaying a home loan reduce EMI or tenure?</summary><p>You can usually choose. Reducing tenure while keeping the EMI unchanged saves the most interest. Floating-rate home loans for individuals generally have no prepayment penalty in India; confirm your lender terms.</p></details>
+<details><summary>How much EMI can I afford on my salary in India?</summary><p>Banks commonly assess FOIR, keeping total EMIs around 40–50% of net monthly income. Keeping EMIs below 40% leaves room for savings and emergencies.</p></details>
+<details><summary>Are there tax benefits on loan EMIs in India?</summary><p>Home loan principal may qualify under Section 80C and interest under Section 24(b) under the old tax regime, subject to limits. Education loan interest may qualify under Section 80E. Tax rules change; consult a tax advisor.</p></details>
+<details><summary>How do banks calculate EMI?</summary><p>Banks use the reducing-balance formula above with monthly rests. The exact EMI can vary slightly with disbursement date, moratorium, fees and rate resets.</p></details>
+<details><summary>What happens if I increase the tenure?</summary><p>EMI falls, but total interest rises — often sharply. Use the schedule above to compare total payable before choosing a longer tenure.</p></details>
+</section>
+<section class="card"><h2>Related Financial Calculators</h2><div class="related"><a href="#calculator">Home Loan Eligibility<span>Estimate max loan from income &amp; FOIR</span></a><a href="#calculator">SIP Return Calculator<span>Plan mutual fund wealth alongside EMIs</span></a><a href="#calculator">FD Maturity Calculator<span>Compare fixed deposit returns in ₹</span></a><a href="#calculator">PPF Tax Saver<span>Project 15-year PPF corpus &amp; 80C savings</span></a></div></section>
+</main>
+<footer><p><b>RupeePlan</b> — India EMI Calculator</p><nav><a href="#faqs">Privacy</a> <a href="#faqs">Terms</a> <a href="#faqs">Contact</a></nav><p class="disclaimer">Estimates only, not financial advice. Rates, fees and eligibility vary by lender — verify final terms with your bank or NBFC before borrowing.</p><p>© 2026 RupeePlan. Made for borrowers in India 🇮🇳</p></footer>
+<div class="sticky-bar"><div><span>Monthly EMI</span><b id="emi-sticky">₹43,391</b></div><a class="btn" href="#schedule">View Breakdown</a></div>
+<script src="/app.js" defer></script>
+</body></html>
